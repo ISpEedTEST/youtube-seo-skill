@@ -22,12 +22,12 @@ Clone the repo into a skills folder.
 
 **Global** (every project):
 ```bash
-git clone https://github.com/<you>/youtube-seo-skill ~/.claude/skills/youtube-seo
+git clone https://github.com/ISpEedTEST/youtube-seo-skill ~/.claude/skills/youtube-seo
 ```
 
 **Per project** (only this repo):
 ```bash
-git clone https://github.com/<you>/youtube-seo-skill .claude/skills/youtube-seo
+git clone https://github.com/ISpEedTEST/youtube-seo-skill .claude/skills/youtube-seo
 ```
 
 On Windows PowerShell, use `$HOME\.claude\skills\youtube-seo`. Claude Code finds the skill from its `SKILL.md` frontmatter. Restart the session, or start a new one, after installing.
